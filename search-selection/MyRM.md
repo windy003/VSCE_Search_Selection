@@ -1,0 +1,1 @@
+mklink /D  "C:\Users\92892\.cursor\extensions\search-selection"  "D:\files\using\VSCE\VSCE_Search_Slection\search-selection"
