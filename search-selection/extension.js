@@ -15,12 +15,6 @@ function activate(context) {
         if (!selection.isEmpty) {
           // 有选中文本：直接用选中的内容
           query = editor.document.getText(selection);
-        } else {
-          // 没有选中：退而求其次，用光标所在的单词
-          const range = editor.document.getWordRangeAtPosition(selection.active);
-          if (range) {
-            query = editor.document.getText(range);
-          }
         }
       }
 
