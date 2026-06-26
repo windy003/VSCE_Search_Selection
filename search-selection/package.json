@@ -17,6 +17,10 @@
       {
         "command": "searchSelection.findInFiles",
         "title": "Search Selection in Files"
+      },
+      {
+        "command": "searchSelection.findFromClipboard",
+        "title": "Search Clipboard in Files"
       }
     ],
     "keybindings": [
@@ -24,6 +28,11 @@
         "command": "searchSelection.findInFiles",
         "key": "ctrl+shift+f",
         "when": "editorTextFocus"
+      },
+      {
+        "command": "searchSelection.findFromClipboard",
+        "key": "ctrl+shift+f",
+        "when": "!editorTextFocus && !terminalFocus"
       }
     ]
   }
