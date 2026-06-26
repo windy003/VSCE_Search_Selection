@@ -23,7 +23,7 @@
       {
         "command": "searchSelection.findInFiles",
         "key": "ctrl+shift+f",
-        "when": "editorTextFocus && editorHasSelection"
+        "when": "editorTextFocus"
       }
     ]
   }
